@@ -5,3 +5,19 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+*.env
+!*.env.example
+*.ini
+
+# Virtual environments
+.venv
+logs/
